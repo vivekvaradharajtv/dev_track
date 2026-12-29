@@ -14,5 +14,13 @@
     "status": "in_progress",
     "priority": "low",
     "reporter_id": 3
+  },
+  {
+    "id": 7,
+    "title": "App crashes on logout",
+    "description": "The app closes unexpectedly when the user logs out",
+    "status": "in_progress",
+    "priority": "low",
+    "reporter_id": 3
   }
 ]
