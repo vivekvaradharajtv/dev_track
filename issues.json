@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Login button not working",
+    "description": "Tapping the login button does nothing on the home screen",
+    "status": "open",
+    "priority": "high",
+    "reporter_id": 2
+  },
+  {
+    "id": 2,
+    "title": "App crashes on logout",
+    "description": "The app closes unexpectedly when the user logs out",
+    "status": "in_progress",
+    "priority": "low",
+    "reporter_id": 3
+  }
+]

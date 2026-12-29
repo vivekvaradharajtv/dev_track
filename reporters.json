@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "name": "Sample Reporter",
+    "email": "sample.reporter@example.com",
+    "team": "Mobile"
+  },
+  {
+    "id": 3,
+    "name": "Demo Reporter",
+    "email": "demo.reporter@example.com",
+    "team": "QA"
+  },
+  {
+    "id": 1,
+    "name": "Alex Tester",
+    "email": "alex.tester@example.com",
+    "team": "Frontend"
+  }
+]
